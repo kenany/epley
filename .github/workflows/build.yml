@@ -36,7 +36,7 @@ jobs:
         with:
           cache: true
           runtime: node@26.15.0
-          version: 12.30.0
+          version: 12.30.1
 
       - name: Install dependencies
         run: pnpm install
@@ -65,7 +65,7 @@ jobs:
         with:
           cache: true
           runtime: node@${{ matrix.node-version }}
-          version: 12.30.0
+          version: 12.30.1
 
       - name: Install dependencies
         run: pnpm install
@@ -89,7 +89,7 @@ jobs:
         with:
           cache: true
           runtime: node@26.15.0
-          version: 12.30.0
+          version: 12.30.1
 
       - name: Install dependencies
         run: pnpm install
@@ -113,7 +113,7 @@ jobs:
         with:
           cache: true
           runtime: node@26.15.0
-          version: 12.30.0
+          version: 12.30.1
 
       - name: Install dependencies
         run: pnpm install
